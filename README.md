@@ -1,0 +1,1 @@
+# Nuray-qrup3-temizleme
